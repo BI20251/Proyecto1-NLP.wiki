@@ -1,14 +1,14 @@
-#Proyecto de Machine Learning enfocado en el analisis de datos para la deteccion de noticias falsas.
+# Proyecto de Machine Learning enfocado en el analisis de datos para la deteccion de noticias falsas.
 
-#Objetivos
+## Objetivos
 
 
-#Sobre Nosotros
+## Sobre Nosotros
 Integrantes
 
 *   Anderson Arevalo Mendoza, 202014997
 *   Juan José Hurtado Cantin, 202224472
 *   Nicolas Perez Ramos, 202221292
 
-#[ETAPA 1]()
-#[ETAPA 2]()
+## [ETAPA 1]()
+## [ETAPA 2]()
