@@ -10,5 +10,5 @@ Integrantes
 *   Juan José Hurtado Cantin, 202224472
 *   Nicolas Perez Ramos, 202221292
 
-## [ETAPA 1]()
+## [ETAPA 1](https://github.com/BI20251/Proyecto1-NLP/wiki/ETAPA-1)
 ## [ETAPA 2]()
