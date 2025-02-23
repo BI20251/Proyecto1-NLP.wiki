@@ -65,7 +65,7 @@ El modelo Random Forest Classifier demostró un excelente desempeño en la detec
 El análisis de las palabras clave extraídas por el modelo Random Forest Classifier revela patrones distintivos entre noticias falsas y reales, donde términos sensacionalistas como “conspiración”, “urgente”, y “revelado” son indicadores frecuentes de noticias FAKE, mientras que palabras como “oficial”, “reporte”, y “evidencia” se asocian a contenido REAL. Esta información es crucial para la organización, ya que permite optimizar la detección de noticias falsas, implementar filtros preventivos basados en estas señales léxicas y educar a los usuarios sobre patrones comunes de desinformación. Además, este enfoque fortalece la confianza del usuario al asegurar que el contenido publicado sea veraz y fiable, contribuyendo directamente a los objetivos estratégicos de la organización. 
 
 # Video
-
+Para acceder al video puede consultarlo en el repositorio o a traves del siguiente [ENLACE](https://youtu.be/BssRFAFSgGQ)
 # Trabajo en equipo 
 Juan José: Realizó el Canvas y su modelo correspondiente de aprendizaje automático, el cual fue Naive Bayes. Usó ChatGPT para encontrar algunos ejemplos de modelo para realizar y corregir algunos errores en el código.
 Anderson: Realizó el entendimiento y preparación de datos y su modelo correspondiente de aprendizaje automático. Usó ChatGPT para mejorar la redacción en la explicación del Notebook y resultados.
