@@ -21,6 +21,6 @@ Juan José: Realizó el Canvas y su modelo correspondiente de aprendizaje autom�
 Anderson: Realizó el entendimiento y preparación de datos y su modelo correspondiente de aprendizaje automático. Usó ChatGPT para mejorar la redacción en la explicación del Notebook y resultados.
 Nicolás: Realizó el análisis de resultados y su modelo correspondiente de aprendizaje automático. Usó chatGPT para encontrar la utilidad del modelo para los objetivos del negocio y corregir algunos errores en el código.
 
-Todos realizamos el trabajo que se nos asignó, por lo cuál el porcentaje de contribución de cada uno es de 33.3%
+Todos realizamos el trabajo que se nos asignó, por lo cual el porcentaje de contribución de cada uno es de 33.3%
 
 #Documentos
