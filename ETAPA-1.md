@@ -1,7 +1,17 @@
+# Documento
+puede consultarlo en el repositorio o a traves del siguiente [ENLACE](https://github.com/BI20251/Proyecto1-NLP/blob/main/ETAPA%201/Documentacion/PROYECTO%201%20ETAPA%201.pdf)
+
+
 # CANVAS
 ![38961db78208251151513c9f0cada561-0](https://github.com/user-attachments/assets/a768cf8f-c3cb-42a6-9e98-92e73008642c)
 ![38961db78208251151513c9f0cada561-1](https://github.com/user-attachments/assets/b9a470ae-f637-43fe-8c6b-bb2dc25a4e80)
 
+Una mejor version se encuentra duisponible en el siguiente [enlace](https://github.com/BI20251/Proyecto1-NLP/blob/main/ETAPA%201/Documentacion/CanvasML%20v1.2.1.pdf)
+# Prediccion 
+disponible en el repositorio y en este [enlace](https://github.com/BI20251/Proyecto1-NLP/blob/main/ETAPA%201/Prediccion/Prediccion_Test.csv)
+
+# notebook 
+consulte en el repositorio o en este [enlace](https://github.com/BI20251/Proyecto1-NLP/blob/main/ETAPA%201/Notebooks/Proyecto_1_Etapa_1_Grupo_7%20(1).ipynb)
 
 # Preprocesamiento
 El conjunto de datos analizado contiene 57,063 registros y está compuesto por las columnas ID, Label, Titulo, descripción y Fecha. La columna Label indica si la noticia es real o falsa, mientras que Titulo y descripción contienen el contenido de la noticia. Al explorar los datos, se identificaron 16 noticias que no tenían títulos o sus valores eran nulos, por lo que se realiza la eliminación de estos datos. Además, se encontraron 5,458 noticias duplicadas por el Titulo y 7,425 noticias duplicadas al tener la misma descripción. los registros que tenían título o descripción duplicada se eliminaron. Para extraer información relevante del texto, se calcularon varias características, como el conteo de palabras en los títulos y descripciones, la palabra más frecuente (moda) y la longitud mínima y máxima de palabras. Los histogramas generados muestran que la mayoría de los títulos tienen entre 50 y 150 caracteres, con palabras que varían entre 1 y 40 caracteres de longitud según lo mostrado en la Fig. 1. 
@@ -73,4 +83,4 @@ Nicolás: Realizó el análisis de resultados y su modelo correspondiente de apr
 
 Todos realizamos el trabajo que se nos asignó, por lo cual el porcentaje de contribución de cada uno es de 33.3%
 
-#Documentos
+
