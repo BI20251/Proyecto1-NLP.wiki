@@ -11,4 +11,4 @@ Integrantes
 *   Nicolas Perez Ramos, 202221292
 
 ## [ETAPA 1](https://github.com/BI20251/Proyecto1-NLP/wiki/ETAPA-1)
-## [ETAPA 2]()
+## [ETAPA 2](https://github.com/BI20251/Proyecto1-NLP/wiki/Etapa-2)
